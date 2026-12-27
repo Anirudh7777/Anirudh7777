@@ -25,3 +25,7 @@ I build web apps with Java, Spring Boot and React. Now I'm learning how AI syste
 ## Skills
 
 Java · Spring Boot · React · TypeScript · Python · PyTorch · SQL · PostgreSQL
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/anirudh250112)
